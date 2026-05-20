@@ -1,0 +1,257 @@
+export default function AllianceIQPartnersWebsite() {
+  return (
+    <div className="min-h-screen bg-white text-gray-900">
+      {/* Header */}
+      <header className="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur border-b border-gray-100">
+        <div className="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
+          <div>
+            <h1 className="text-2xl font-bold tracking-tight">AllianceIQ Partners</h1>
+          </div>
+
+          <nav className="hidden md:flex gap-8 text-sm font-medium text-gray-700">
+            <a href="#about" className="hover:text-black transition">About</a>
+            <a href="#services" className="hover:text-black transition">Services</a>
+            <a href="#industries" className="hover:text-black transition">Industries</a>
+            <a href="#contact" className="hover:text-black transition">Contact</a>
+          </nav>
+        </div>
+      </header>
+
+      {/* Hero Section */}
+      <section className="pt-40 pb-28 px-6 bg-gradient-to-br from-slate-950 via-slate-900 to-slate-800 text-white">
+        <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
+          <div>
+            <div className="inline-flex items-center bg-white/10 border border-white/10 rounded-full px-4 py-2 text-sm mb-6">
+              India & APAC Strategic Growth Consulting
+            </div>
+
+            <h1 className="text-5xl md:text-6xl font-bold leading-tight mb-8">
+              Enabling Strategic Partnerships & Market Expansion
+            </h1>
+
+            <p className="text-xl text-gray-300 leading-relaxed mb-10">
+              AllianceIQ Partners helps global and Indian businesses identify strategic opportunities, connect with decision-makers, and accelerate growth across India and Asia-Pacific markets.
+            </p>
+
+            <div className="flex flex-wrap gap-4">
+              <button className="bg-white text-slate-900 px-7 py-4 rounded-2xl font-semibold shadow-xl hover:scale-105 transition">
+                Schedule a Strategy Call
+              </button>
+
+              <button className="border border-white px-7 py-4 rounded-2xl font-semibold hover:bg-white hover:text-slate-900 transition">
+                Explore Services
+              </button>
+            </div>
+          </div>
+
+          <div>
+            <div className="bg-white/10 backdrop-blur-xl border border-white/10 rounded-[32px] p-10 shadow-2xl">
+              <h3 className="text-3xl font-semibold mb-8">Core Expertise</h3>
+
+              <div className="space-y-6">
+                <div className="bg-white/10 rounded-2xl p-5">
+                  <h4 className="text-xl font-semibold mb-2">Strategic Alliances</h4>
+                  <p className="text-gray-300 leading-relaxed">
+                    Identification and engagement of distributors, OEMs, technology partners, and enterprise collaborators.
+                  </p>
+                </div>
+
+                <div className="bg-white/10 rounded-2xl p-5">
+                  <h4 className="text-xl font-semibold mb-2">Market Intelligence</h4>
+                  <p className="text-gray-300 leading-relaxed">
+                    Research-led insights including market sizing, competitor analysis, pricing, and opportunity mapping.
+                  </p>
+                </div>
+
+                <div className="bg-white/10 rounded-2xl p-5">
+                  <h4 className="text-xl font-semibold mb-2">CXO Engagement</h4>
+                  <p className="text-gray-300 leading-relaxed">
+                    Executive-level outreach and meeting enablement for high-value business conversations.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* About */}
+      <section id="about" className="py-24 px-6 bg-gray-50">
+        <div className="max-w-6xl mx-auto text-center">
+          <h2 className="text-5xl font-bold mb-8">About AllianceIQ Partners</h2>
+
+          <p className="text-xl text-gray-600 leading-relaxed max-w-5xl mx-auto">
+            AllianceIQ Partners is a boutique strategic consulting firm focused on helping companies expand into India and APAC markets through research-driven business intelligence and strategic alliance development. We bridge the gap between market opportunities and executive-level business engagement.
+          </p>
+        </div>
+      </section>
+
+      {/* Services */}
+      <section id="services" className="py-28 px-6 bg-white">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-20">
+            <h2 className="text-5xl font-bold mb-6">Our Services</h2>
+            <p className="text-xl text-gray-600">
+              Comprehensive consulting support for business growth and market expansion.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {[
+              {
+                title: 'Market Research & Intelligence',
+                desc: 'Primary and secondary research including market sizing, competitor benchmarking, customer insights, and growth opportunity analysis.',
+              },
+              {
+                title: 'Strategic Partner Identification',
+                desc: 'Discovery and evaluation of distributors, channel partners, manufacturers, suppliers, and alliance opportunities.',
+              },
+              {
+                title: 'CXO-Level Outreach',
+                desc: 'Targeted executive engagement and meeting facilitation with key decision-makers across industries.',
+              },
+              {
+                title: 'India Market Entry Consulting',
+                desc: 'Go-to-market strategy, localization planning, partner engagement, and market entry execution support.',
+              },
+              {
+                title: 'Vendor & Channel Development',
+                desc: 'Identification and onboarding support for vendors, distributors, and commercial ecosystem development.',
+              },
+              {
+                title: 'Business Expansion Advisory',
+                desc: 'Strategic support for companies expanding operations across India and Asia-Pacific markets.',
+              },
+            ].map((service, idx) => (
+              <div
+                key={idx}
+                className="border border-gray-200 rounded-[28px] p-8 hover:shadow-2xl transition duration-300 bg-white"
+              >
+                <h3 className="text-2xl font-semibold mb-4">{service.title}</h3>
+                <p className="text-gray-600 leading-relaxed text-lg">{service.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Industries */}
+      <section id="industries" className="py-28 px-6 bg-slate-950 text-white">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-20">
+            <h2 className="text-5xl font-bold mb-6">Industries We Serve</h2>
+            <p className="text-xl text-gray-400">
+              Supporting growth-focused businesses across multiple B2B sectors.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
+            {[
+              'Industrial Equipment',
+              'Energy & CleanTech',
+              'Food Ingredients',
+              'Specialty Chemicals',
+              'Packaging',
+              'Manufacturing',
+              'Automotive Components',
+              'B2B Technology',
+            ].map((industry, idx) => (
+              <div
+                key={idx}
+                className="bg-white/5 border border-white/10 rounded-3xl p-8 text-center hover:bg-white/10 transition"
+              >
+                <p className="font-medium text-lg">{industry}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Value Proposition */}
+      <section className="py-28 px-6 bg-gray-50">
+        <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
+          <div>
+            <h2 className="text-5xl font-bold mb-10">Why Companies Choose Us</h2>
+
+            <div className="space-y-8">
+              <div>
+                <h3 className="text-2xl font-semibold mb-3">Research + Relationship Building</h3>
+                <p className="text-gray-600 text-lg leading-relaxed">
+                  We combine deep market intelligence with practical business engagement and strategic networking.
+                </p>
+              </div>
+
+              <div>
+                <h3 className="text-2xl font-semibold mb-3">Decision-Maker Access</h3>
+                <p className="text-gray-600 text-lg leading-relaxed">
+                  Strong expertise in engaging CXOs and senior stakeholders for strategic business discussions.
+                </p>
+              </div>
+
+              <div>
+                <h3 className="text-2xl font-semibold mb-3">India & APAC Expertise</h3>
+                <p className="text-gray-600 text-lg leading-relaxed">
+                  In-depth understanding of regional business dynamics, commercial ecosystems, and market-entry challenges.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div className="bg-white rounded-[32px] p-12 shadow-2xl border border-gray-100">
+            <h3 className="text-4xl font-bold mb-8">Our Mission</h3>
+
+            <p className="text-gray-600 text-xl leading-relaxed mb-8">
+              To help businesses unlock growth opportunities through strategic alliances, market intelligence, and executive-level business connectivity.
+            </p>
+
+            <div className="border-l-4 border-slate-900 pl-6 italic text-xl text-gray-700 leading-relaxed">
+              “Connecting the right businesses with the right opportunities.”
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* CTA */}
+      <section id="contact" className="py-28 px-6 bg-gradient-to-r from-slate-900 to-black text-white text-center">
+        <div className="max-w-5xl mx-auto">
+          <h2 className="text-5xl md:text-6xl font-bold leading-tight mb-8">
+            Ready to Expand Across India & APAC?
+          </h2>
+
+          <p className="text-xl text-gray-300 leading-relaxed mb-12 max-w-3xl mx-auto">
+            AllianceIQ Partners helps organizations identify growth opportunities, build strategic partnerships, and accelerate market expansion through research-driven consulting and executive engagement.
+          </p>
+
+          <div className="flex flex-wrap justify-center gap-5">
+            <button className="bg-white text-black px-8 py-4 rounded-2xl font-semibold hover:scale-105 transition shadow-xl">
+              Book a Consultation
+            </button>
+
+            <button className="border border-white px-8 py-4 rounded-2xl font-semibold hover:bg-white hover:text-black transition">
+              Contact Us
+            </button>
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="bg-black text-gray-400 py-12 px-6">
+        <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+          <div>
+            <h3 className="text-white text-3xl font-bold mb-2">
+              AllianceIQ Partners
+            </h3>
+            <p className="text-gray-500">
+              Strategic Alliances • Market Intelligence • Business Expansion
+            </p>
+          </div>
+
+          <div className="text-center md:text-right text-sm space-y-1">
+            <p>contact@allianceiqpartners.com</p>
+            <p>India | APAC Markets</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+  );
+}
